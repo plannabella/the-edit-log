@@ -6,7 +6,7 @@ The Edit Log is a visual content calendar designed to help creators plan videos,
 
 Built with **React, TypeScript and Vite**, with a custom calendar implementation and TikTok API integration.
 
-[Live Demo](YOUR-LIVE-DEMO-URL) · [Development & Setup Guide](DEVELOPMENT.md)
+[Live Demo](https://the-edit-log.vercel.app/) · [Development & Setup Guide](DEVELOPMENT.md)
 
 ---
 
