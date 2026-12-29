@@ -112,3 +112,30 @@
 .cp .menu .holidays select{width:100%;padding:0 0 6px;border:0;border-bottom:1px solid #b9827c;border-radius:0;background:transparent;font-size:13px}
 .cp .menu .holidays a,.cp .menu .holidays button{padding:0;border:0;color:inherit;text-decoration:none;text-align:left}
 .cp .menu .holidays a:hover,.cp .menu .holidays button:hover{text-decoration:underline}
+
+.legal-page {
+    max-width: 44rem;
+    margin: 3rem auto;
+    padding: 3rem;
+    background: #fff;
+    color: #2b2b2b;
+    border: 1px solid #eee;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgb(0 0 0 / 6%);
+    line-height: 1.7;
+    text-align: left;
+  }
+  .legal-page h1 { font-size: 2.4rem; margin: 0 0 0.25rem; line-height: 1.2; }
+  .legal-page h1 + p { color: #888; font-size: 0.85rem; margin-bottom: 2rem; }
+  .legal-page h2 {
+    font-size: 1.1rem;
+    margin: 2rem 0 0.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eee;
+  }
+  .legal-page a { color: inherit; font-weight: 600; text-underline-offset: 3px; }
+  
+  @media (max-width: 600px) {
+    .legal-page { margin: 1rem; padding: 1.5rem; }
+    .legal-page h1 { font-size: 1.8rem; }
+  }

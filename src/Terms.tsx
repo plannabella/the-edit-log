@@ -1,6 +1,7 @@
 export default function Terms() {
     return (
       <main className="legal-page">
+       <a href="/">← Back to The Edit Log</a>
         <h1>Terms of Service</h1>
         <p>Last updated: December 23, 2026</p>
   
@@ -88,7 +89,7 @@ export default function Terms() {
         <p>
           For questions about these terms, contact:
           {" "}
-          <a href="mailto:YOUR_EMAIL@example.com">
+          <a href="mailto:annabel-m@hotmail.com">
             YOUR_EMAIL@example.com
           </a>
         </p>
